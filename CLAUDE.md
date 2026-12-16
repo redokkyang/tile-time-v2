@@ -30,3 +30,6 @@
 - 用 r128 是因為 cdnjs 新版沒有 UMD 檔；要換新版需改成 ES module（importmap）
 - Claude 的 Artifact 會擋外部連線（cdnjs 例外）
 - 尚未在 Safari／iPhone 實測；陰影貼圖 2048，手機若卡可降到 1024
+- 兩個面不要放在同一個平面上（會閃條紋，z-fighting）；緊貼的東西至少錯開 0.5～2 公分
+- 房子外殼和拱門隔牆的材質要包 `shell()`（`shadowSide=DoubleSide`），屋內牆角才不會漏出太陽光；不要對太陽光加 `normalBias`，雙面材質（衣服、葉子）會出現條紋
+- `exit()` 的視線是用方向角內插（不是內插注視點），鏡頭經過注視點旁邊才不會瞬間甩頭
